@@ -1,0 +1,28 @@
+# The Houseplant Out-of-Office
+
+One-line entry for the make.fun bounty
+`u-eager-stork-81-9647-the-houseplant-out-of-office-7c586047`.
+
+The program writes a single out-of-office auto-reply, as if a
+houseplant sent it, to `entry.txt` (120 characters or fewer).
+
+## Run
+
+```sh
+python3 main.py
+```
+
+The output directory defaults to `/output`; set
+`MAKEFUN_OUTPUT_DIR` to write elsewhere. The run is fully
+deterministic: the same line, byte for byte, every time.
+
+## Why this line
+
+The fern has been photosynthesizing since March with nobody
+watering it, so the auto-reply itself is the complaint — and the
+escalation path is a cactus who is somehow even drier.
+
+## The entry
+
+> Out of office: photosynthesizing since March, still no water.
+> Urgent? Ask the cactus - he's drier than me.
